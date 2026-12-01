@@ -1,0 +1,9 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: ms-report
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/onclass_reports
