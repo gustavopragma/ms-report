@@ -14,7 +14,7 @@ public class RegisterEnrollmentReportUseCase {
         this.bootcampReportRepository = bootcampReportRepository;
     }
 
-    public Mono<Void> register(List<Long> bootcampsId, EnrolledPerson enrolledPerson) {
-        return bootcampReportRepository.addEnrolledPersonToBootcamps(bootcampsId, enrolledPerson);
+    public Mono<Void> register(List<Long> bootcampIds, EnrolledPerson enrolledPerson) {
+        return bootcampReportRepository.addEnrolledPersonToBootcamps(bootcampIds, enrolledPerson);
     }
 }

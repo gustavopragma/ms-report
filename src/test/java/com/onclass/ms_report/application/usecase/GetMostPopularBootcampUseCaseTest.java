@@ -30,7 +30,7 @@ public class GetMostPopularBootcampUseCaseTest {
     @Test
     void getBootcampReportSuccess() {
         BootcampReport report = new BootcampReport(
-            1L,
+            "123",
             10L,
             "Java WebFlux",
             "Desc",

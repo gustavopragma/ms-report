@@ -4,7 +4,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 public class BootcampReport {
-    private Long id;
+    private String id;
     private Long bootcampId;
     private String name;
     private String description;
@@ -19,7 +19,7 @@ public class BootcampReport {
     public BootcampReport() {}
 
     public BootcampReport(
-        Long id,
+        String id,
         Long bootcampId,
         String name,
         String description,
@@ -44,11 +44,11 @@ public class BootcampReport {
         this.enrolledPersons = enrolledPersons;
     }
 
-    public Long getId() {
+    public String getId() {
         return id;
     }
 
-    public void setId(Long id) {
+    public void setId(String id) {
         this.id = id;
     }
 
